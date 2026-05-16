@@ -23,7 +23,7 @@ Build these to solidify your learning:
 1.  **Calculator**: A CLI tool for basic arithmetic. [See starter code here](./projects/calculator.py)
 2.  **Quiz App**: Multiple choice questions with scoring. [See starter code here](./projects/quiz_app.py)
 3.  **To-do List**: Add, remove, and view tasks in the terminal.
-4.  **Number Guessing Game**: Random number generation and user input handling.
+4.  **Number Guessing Game**: Random number generation and user input handling. [See starter code here](./projects/number_guessing.py)
 
 ## 📚 Resources
 - [Python Official Docs](https://docs.python.org/3/tutorial/index.html)
