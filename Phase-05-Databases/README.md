@@ -21,8 +21,8 @@ Data is the heart of most applications. Learn how to store, retrieve, and manage
 
 ## 🛠️ Practice Projects
 
-1.  **Notes App with Database**: Save and retrieve user notes from a SQLite database.
-2.  **User Authentication System**: Securely store user credentials (hashed passwords) and handle logins.
+1.  **Notes app with database**: Save and retrieve user notes from a SQLite database. [See starter code here](./projects/notes_db.py)
+2.  **User authentication system**: Securely store user credentials (hashed passwords) and handle logins. [See starter code here](./projects/user_auth.py)
 
 ---
 [⬅️ Back to Main Roadmap](../README.md)

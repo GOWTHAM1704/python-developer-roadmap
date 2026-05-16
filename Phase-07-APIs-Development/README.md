@@ -14,7 +14,7 @@ Modern web apps are built on APIs. Learn how to create services that can communi
 
 ## 🛠️ Practice Projects
 
-1.  **Weather API**: A service that returns weather data based on location.
+1.  **Weather API**: A service that returns weather data based on location. [See starter code here](./projects/weather_api.py)
 2.  **Blog API**: Full CRUD (Create, Read, Update, Delete) for blog posts and comments.
 3.  **Authentication API**: A dedicated service for user signup, login, and token refresh.
 

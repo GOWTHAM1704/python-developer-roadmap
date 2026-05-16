@@ -18,10 +18,16 @@ This is where you choose your primary framework and learn to build the "brain" o
 - **Middleware**: Code that runs before or after a request.
 - **Security Basics**: CSRF protection, CORS, and data validation.
 
+## 🛠️ Practice Projects
+
+1.  **Weather API**: A service that returns weather data based on location. [See starter code here](./projects/weather_api.py)
+2.  **Blog API**: Full CRUD (Create, Read, Update, Delete) for blog posts and comments.
+
 ## 🛠️ Recommended Project Path
 
 - **Intermediate**: Expense tracker or Authentication system.
 - **Advanced**: E-commerce backend or Task management system.
+- **Starter**: [Simple FastAPI App](./projects/simple_fastapi.py)
 
 ---
 [⬅️ Back to Main Roadmap](../README.md)

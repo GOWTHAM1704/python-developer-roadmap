@@ -15,7 +15,7 @@ For those who want to reach the senior level and build highly scalable systems.
 
 1.  **Chat Application**: Real-time messaging using WebSockets.
 2.  **Social Media API**: Complex relationships, feeds, and notifications.
-3.  **URL Shortener**: With analytics and high-performance redirection.
+3.  **Caching Example**: Improving performance with **Redis**. [See starter code here](./projects/caching_example.py)
 
 ---
 [⬅️ Back to Main Roadmap](../README.md)
