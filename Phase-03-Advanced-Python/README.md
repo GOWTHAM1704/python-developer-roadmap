@@ -16,9 +16,9 @@ Master the features that make Python incredibly powerful for high-performance an
 
 ## 🛠️ Practice Projects
 
-1.  **Multi-threaded Downloader**: Download multiple files simultaneously.
-2.  **Log Parser**: Extract specific data from large server log files using Regex.
-3.  **Async API Fetcher**: Fetch data from multiple APIs concurrently using `httpx` or `aiohttp`.
+1.  **Multi-threaded Downloader**: Download multiple files simultaneously. [See starter code here](./projects/threaded_downloader.py)
+2.  **Log Parser**: Extract specific data from large server log files using Regex. [See starter code here](./projects/log_parser.py)
+3.  **Async API Fetcher**: Fetch data from multiple APIs concurrently using `httpx` or `aiohttp`. [See starter code here](./projects/async_fetcher.py)
 
 ## 📚 Resources
 - [Real Python](https://realpython.com/)
