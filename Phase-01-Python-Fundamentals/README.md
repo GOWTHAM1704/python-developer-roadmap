@@ -20,7 +20,7 @@ This phase focuses on building a rock-solid foundation in Python syntax and basi
 ## 🛠️ Practice Projects
 
 Build these to solidify your learning:
-1.  **Calculator**: A CLI tool for basic arithmetic.
+1.  **Calculator**: A CLI tool for basic arithmetic. [See starter code here](./projects/calculator.py)
 2.  **Quiz App**: Multiple choice questions with scoring.
 3.  **To-do List**: Add, remove, and view tasks in the terminal.
 4.  **Number Guessing Game**: Random number generation and user input handling.
