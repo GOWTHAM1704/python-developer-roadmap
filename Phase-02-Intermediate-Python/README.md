@@ -26,7 +26,7 @@ OOP is heavily used in:
 
 1.  **Library Management System**: Use OOP to manage books, authors, and members. [See starter code here](./projects/library_system.py)
 2.  **Expense Tracker**: Save expenses to a file and generate summaries. [See starter code here](./projects/expense_tracker.py)
-3.  **Student Database App**: A simple CRUD application for student records.
+3.  **Student Database App**: A simple CRUD application for student records. [See starter code here](./projects/student_db.py)
 
 ---
 [⬅️ Back to Main Roadmap](../README.md)
